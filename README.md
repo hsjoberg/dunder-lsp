@@ -80,8 +80,7 @@ store-final-htlc-resolutions=true
 lnd only stores outcomes from the moment this is on; older HTLCs can't be
 looked up.
 
-Recommended, also in `[Application Options]` (the option has no `routerrpc.`
-prefix; lnd refuses to start with `routerrpc.requireinterceptor`):
+Recommended, also in `[Application Options]`:
 
 ```ini
 ; While Dunder is disconnected, fail new forwards instead of forwarding them
